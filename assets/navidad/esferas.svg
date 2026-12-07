@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" role="img" aria-label="Esferas navideñas colgando, en oro rosa">
+  <style>
+    @keyframes sw { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+    @keyframes bl { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+    .a { animation: sw 5s ease-in-out infinite; transform-origin: 96px 0; }
+    .b { animation: sw 6s ease-in-out -2s infinite; transform-origin: 220px 0; }
+    .c { animation: sw 4.5s ease-in-out -1s infinite; transform-origin: 344px 0; }
+    .s { animation: bl 2.8s ease-in-out infinite; }
+    .s:nth-of-type(2n) { animation-delay: -1.2s; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2BF95"/><stop offset="1" stop-color="#96693C"/>
+    </linearGradient>
+    <linearGradient id="pk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#F2D5C4"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 6 C 110 40, 330 40, 440 6" stroke="#B98B5C" stroke-width="1.4" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/>
+
+  <g class="a">
+    <line x1="96" y1="0" x2="96" y2="118" stroke="#B98B5C" stroke-width="1.2"/>
+    <rect x="88" y="114" width="16" height="12" rx="2" fill="#B98B5C"/>
+    <circle cx="96" cy="160" r="36" fill="url(#rg)"/>
+    <path d="M62 152 C 80 164, 112 164, 130 152" stroke="#FDFBF8" stroke-width="2" fill="none" opacity=".75"/>
+    <path d="M64 172 C 82 182, 110 182, 128 172" stroke="#FDFBF8" stroke-width="1.2" stroke-dasharray="2 5" fill="none" opacity=".8"/>
+    <ellipse cx="82" cy="144" rx="7" ry="11" fill="#FFFDF9" opacity=".35" transform="rotate(30 82 144)"/>
+  </g>
+
+  <g class="b">
+    <line x1="220" y1="0" x2="220" y2="176" stroke="#B98B5C" stroke-width="1.2"/>
+    <rect x="210" y="172" width="20" height="14" rx="2" fill="#B98B5C"/>
+    <circle cx="220" cy="236" r="52" fill="url(#pk)" stroke="#DFC9AE" stroke-width="1"/>
+    <path d="M220 204 L226 222 L245 222 L230 233 L236 251 L220 240 L204 251 L210 233 L195 222 L214 222 Z" fill="#B98B5C"/>
+    <path d="M172 262 C 196 276, 244 276, 268 262" stroke="#B98B5C" stroke-width="1.2" stroke-dasharray="2 5" fill="none"/>
+    <ellipse cx="200" cy="214" rx="9" ry="15" fill="#FFFFFF" opacity=".6" transform="rotate(30 200 214)"/>
+  </g>
+
+  <g class="c">
+    <line x1="344" y1="0" x2="344" y2="86" stroke="#B98B5C" stroke-width="1.2"/>
+    <rect x="337" y="82" width="14" height="10" rx="2" fill="#B98B5C"/>
+    <circle cx="344" cy="120" r="29" fill="#33322F"/>
+    <circle cx="344" cy="120" r="21" fill="none" stroke="#B98B5C" stroke-width="1" stroke-dasharray="1 5"/>
+    <ellipse cx="333" cy="108" rx="5" ry="8" fill="#FFFDF9" opacity=".25" transform="rotate(30 333 108)"/>
+  </g>
+
+  <g fill="#B98B5C">
+    <path class="s" d="M150 70 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 z"/>
+    <path class="s" d="M300 220 l2.4 7 7 2.4 -7 2.4 -2.4 7 -2.4 -7 -7 -2.4 7 -2.4 z"/>
+    <path class="s" d="M400 180 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 z"/>
+    <path class="s" d="M40 250 l2.4 7 7 2.4 -7 2.4 -2.4 7 -2.4 -7 -7 -2.4 7 -2.4 z"/>
+  </g>
+</svg>

@@ -7,6 +7,7 @@
 //   /mujer, /hombre, /bebes   categorías  (+ /mujer/aros, /hombre/cadenas…)
 //   /joya/149-aros-flor-...   ficha de producto (vista rápida abierta)
 //   /ayuda/envios …           páginas de ayuda
+//   /navidad                  guía de regalos de Navidad
 //   /seguimiento, /carrito    (noindex)
 // vercel.json reescribe todas estas rutas al mismo HTML. Este archivo se carga
 // sincrónico en el <head> para dejar título/descripción/canonical correctos
@@ -97,6 +98,7 @@
       var h = b ? SLUG_HELP[b] : 'envios';
       return h ? { view: 'help', help: h } : null;
     }
+    if (a === 'navidad' && parts.length === 1) return { view: 'xmas' };
     if (a === 'seguimiento' && parts.length === 1) return { view: 'tracking' };
     if (a === 'carrito' && parts.length === 1) return { view: 'cart' };
     return null;
@@ -112,6 +114,7 @@
           ? base + '/' + slug(r.type) : base;
       }
       case 'help': return '/ayuda/' + (HELP_SLUG[r.help] || 'envios');
+      case 'xmas': return '/navidad';
       case 'tracking': return '/seguimiento';
       case 'cart': return '/carrito';
       default: return '/';
@@ -203,6 +206,12 @@
           })
         });
       }
+      return out;
+    }
+    if (r.view === 'xmas') {
+      out.title = 'Regalos de Navidad en Plata 925 | Guía de regalos | ' + NAME;
+      out.desc = 'Ideas de regalo de Navidad en Plata 925 para mamá, tu pareja, él y los más pequeños, ordenadas por presupuesto. Compra hasta el 18 de diciembre y recibe antes de Nochebuena. ' + SHIP;
+      out.ld.push(crumbs([['Inicio', '/'], ['Regalos de Navidad', path]]));
       return out;
     }
     if (r.view === 'tracking') {

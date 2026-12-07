@@ -62,6 +62,7 @@ async function main() {
   const add = (loc, priority, changefreq, extra) => urls.push({ loc: SEO.SITE + loc, priority, changefreq, extra: extra || '' });
 
   add('/', '1.0', 'daily');
+  add('/navidad', '0.9', 'daily');
   add('/joyas', '0.9', 'daily');
   for (const cat of ['mujer', 'hombre', 'bebes']) {
     const inCat = products.filter(p => p.cat === cat);

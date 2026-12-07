@@ -12,6 +12,7 @@
     { "source": "/joya/:producto", "destination": "/EmiGus Joyas.dc.html" },
     { "source": "/ayuda", "destination": "/EmiGus Joyas.dc.html" },
     { "source": "/ayuda/:tema", "destination": "/EmiGus Joyas.dc.html" },
+    { "source": "/navidad", "destination": "/EmiGus Joyas.dc.html" },
     { "source": "/(seguimiento|carrito)", "destination": "/EmiGus Joyas.dc.html" }
   ]
 }
