@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" width="320" height="100">
+  <g>
+    <path d="M30 18 L52 58 L42 58 L60 86 L0 86 L18 58 L8 58 Z" fill="#3D6E48"/>
+    <path d="M30 18 L38 33 C 33 36, 27 36, 22 33 Z M18 58 L22 52 C 28 55, 34 55, 40 52 L42 58 C 34 61, 26 61, 18 58 Z" fill="#FFFDF9" opacity=".95"/>
+    <rect x="26" y="86" width="8" height="8" fill="#6E5236"/>
+  </g>
+  <g>
+    <path d="M100 2 L130 50 L116 50 L140 90 L60 90 L84 50 L70 50 Z" fill="#244A30"/>
+    <path d="M100 2 L111 20 C 104 24, 96 24, 89 20 Z M84 50 L89 43 C 96 47, 104 47, 111 43 L116 50 C 106 54, 94 54, 84 50 Z" fill="#FFFDF9" opacity=".95"/>
+    <circle cx="100" cy="2" r="3.5" fill="#E2BF95"/>
+  </g>
+  <g>
+    <path d="M178 40 L194 66 L186 66 L200 90 L156 90 L170 66 L162 66 Z" fill="#4C7F55"/>
+    <path d="M178 40 L184 50 C 180 52, 176 52, 172 50 Z" fill="#FFFDF9" opacity=".95"/>
+  </g>
+  <g>
+    <path d="M250 12 L276 56 L264 56 L284 90 L216 90 L236 56 L224 56 Z" fill="#2F5D3A"/>
+    <path d="M250 12 L259 28 C 253 31, 247 31, 241 28 Z M236 56 L240 50 C 246 53, 254 53, 260 50 L264 56 C 255 59, 245 59, 236 56 Z" fill="#FFFDF9" opacity=".95"/>
+  </g>
+  <g>
+    <path d="M306 50 L318 70 L312 70 L322 90 L290 90 L300 70 L294 70 Z" fill="#3D6E48"/>
+  </g>
+  <path d="M0 88 C 60 82, 120 92, 180 86 S 280 84, 320 88 L320 100 L0 100 Z" fill="#FFFDF9"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 140" width="460" height="140">
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D7383F"/><stop offset="1" stop-color="#8E1C22"/></linearGradient></defs>
+  <!-- estela de estrellitas -->
+  <g fill="#E2BF95"><circle cx="440" cy="92" r="2"/><circle cx="452" cy="80" r="1.4"/><circle cx="430" cy="104" r="1.2"/><path d="M420 70 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/></g>
+  <!-- riendas -->
+  <path d="M308 86 C 260 70, 200 66, 150 62 M308 90 C 250 84, 130 84, 60 66" stroke="#B98B5C" stroke-width="1.6" fill="none"/>
+  <!-- renos -->
+  <g fill="#8A5A3B">
+    <g>
+      <ellipse cx="72" cy="70" rx="26" ry="11"/>
+      <path d="M48 66 C 40 58, 36 48, 40 40 L48 42 C 48 50, 52 56, 58 62 Z"/>
+      <ellipse cx="38" cy="38" rx="9" ry="6"/>
+      <path d="M58 76 L44 92 L48 95 L64 80 Z M66 78 L60 98 L65 99 L72 80 Z M88 74 L104 86 L102 90 L84 80 Z M94 70 L114 74 L112 79 L92 76 Z"/>
+      <path d="M96 64 C 104 60, 108 64, 104 68 Z"/>
+    </g>
+    <g>
+      <ellipse cx="168" cy="66" rx="26" ry="11"/>
+      <path d="M144 62 C 136 54, 132 44, 136 36 L144 38 C 144 46, 148 52, 154 58 Z"/>
+      <ellipse cx="134" cy="34" rx="9" ry="6"/>
+      <path d="M154 72 L140 88 L144 91 L160 76 Z M162 74 L156 94 L161 95 L168 76 Z M184 70 L200 82 L198 86 L180 76 Z M190 66 L210 70 L208 75 L188 72 Z"/>
+      <path d="M192 60 C 200 56, 204 60, 200 64 Z"/>
+    </g>
+  </g>
+  <g stroke="#6E4A30" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M40 33 L36 18 M37 24 L30 20 M36 18 L32 12 M36 18 L41 13"/><path d="M44 34 L46 20 M45 25 L52 21"/>
+    <path d="M136 29 L132 14 M133 20 L126 16 M132 14 L128 8 M132 14 L137 9"/><path d="M140 30 L142 16 M141 21 L148 17"/>
+  </g>
+  <circle cx="30" cy="39" r="3.2" fill="#C42C33"/><circle cx="126" cy="35" r="2.2" fill="#3B2A1E"/>
+  <circle cx="40" cy="36" r="1.2" fill="#FFFDF9"/><circle cx="136" cy="32" r="1.2" fill="#FFFDF9"/>
+  <!-- trineo -->
+  <path d="M300 104 C 318 112, 380 112, 402 100 C 410 96, 414 88, 410 84" stroke="#C99C6E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M318 104 L322 96 M384 104 L380 96" stroke="#C99C6E" stroke-width="3"/>
+  <path d="M302 64 C 300 84, 306 96, 320 98 L 392 98 C 404 98, 410 88, 410 74 L 396 74 C 392 86, 384 88, 376 86 L 334 86 C 322 86, 318 78, 318 64 Z" fill="url(#s)"/>
+  <path d="M318 86 L392 86" stroke="#E2BF95" stroke-width="2"/>
+  <!-- saco de regalos -->
+  <path d="M376 72 C 372 50, 386 34, 402 40 C 414 46, 412 64, 404 76 Z" fill="#A47548"/>
+  <path d="M388 40 C 392 34, 400 34, 402 40" stroke="#6E4A30" stroke-width="2" fill="none"/>
+  <rect x="380" y="30" width="12" height="12" fill="#3D6E48"/><rect x="384.5" y="30" width="3" height="12" fill="#E2BF95"/>
+  <!-- viejito pascuero -->
+  <path d="M330 80 C 326 60, 334 44, 350 42 C 364 42, 372 56, 370 80 Z" fill="url(#s)"/>
+  <rect x="330" y="70" width="40" height="6" fill="#33322F"/><rect x="346" y="69" width="8" height="8" fill="#E2BF95"/>
+  <circle cx="350" cy="34" r="10" fill="#F2CFB3"/>
+  <path d="M340 36 C 340 50, 360 50, 360 36 C 356 42, 344 42, 340 36 Z" fill="#FFFDF9"/>
+  <path d="M339 30 C 340 16, 356 12, 366 22 C 370 26, 372 30, 374 34 L 368 34 C 364 28, 360 26, 360 28 L 339 30 Z" fill="url(#s)"/>
+  <circle cx="375" cy="35" r="4" fill="#FFFDF9"/>
+  <rect x="337" y="27" width="25" height="6" rx="3" fill="#FFFDF9"/>
+  <path d="M332 52 C 320 54, 312 60, 308 72" stroke="#C42C33" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="307" cy="74" r="4" fill="#33322F"/>
+</svg>
