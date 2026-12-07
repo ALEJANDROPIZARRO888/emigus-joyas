@@ -210,7 +210,7 @@
     }
     if (r.view === 'xmas') {
       out.title = 'Regalos de Navidad en Plata 925 | Guía de regalos | ' + NAME;
-      out.desc = 'Ideas de regalo de Navidad en Plata 925 para mamá, tu pareja, él y los más pequeños, ordenadas por presupuesto. Compra hasta el 18 de diciembre y recibe antes de Nochebuena. ' + SHIP;
+      out.desc = 'Ideas de regalo de Navidad en Plata 925 para mamá, tu pareja, él y los más pequeños, ordenadas por presupuesto. Listas para envolver y enviar a todo Chile. ' + SHIP;
       out.ld.push(crumbs([['Inicio', '/'], ['Regalos de Navidad', path]]));
       return out;
     }
