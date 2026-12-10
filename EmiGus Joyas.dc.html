@@ -113,6 +113,34 @@
     [data-cyber-title] { flex-basis: 100% !important; font-size: 26px !important; }
     main h1 { font-size: 36px !important; }
     main h2 { font-size: 28px !important; }
+    /* iPhone (375-390px): el encabezado medía ~399px y se salía de la pantalla,
+       y Safari achicaba toda la página para que cupiera. */
+    [data-logo] img { height: 52px !important; }
+    [data-hdr] { gap: 12px !important; }
+    [data-hdr-icons] { gap: 2px !important; margin-left: auto; }
+    html[data-navidad] header [data-logo]::before { left: 10px; top: -4px; width: 27px; height: 20px; }
+    [data-testi] { grid-template-columns: 1fr !important; }
+    [data-testi] > div { padding: 32px 24px !important; }
+    [data-footlinks] { flex-wrap: wrap !important; gap: 10px 20px !important; }
+  }
+  @media (max-width: 480px) {
+    /* Ya existe el botón flotante de WhatsApp; en pantallas chicas sobra en el encabezado. */
+    [data-hdr] [data-asesoria] { display: none !important; }
+  }
+  @media (max-width: 980px) {
+    /* Columnas que nunca empujen el ancho de la página */
+    [data-g], [data-catgrid], [data-cartgrid] { grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr)) !important; }
+    [data-g="6b"], [data-g="4"], [data-g="3"] { --cols: 2; }
+    [data-g="6"] { --cols: 3; }
+    [data-testi] { --cols: 1; }
+    [data-g] > *, [data-catgrid] > *, [data-cartgrid] > * { min-width: 0; }
+    [data-sortbar] { flex-wrap: wrap !important; gap: 12px !important; }
+    /* iPhone hace zoom al tocar un campo con letra menor a 16px y no vuelve:
+       la página queda "agrandada" al tocar Ordenar, buscar o el carrito. */
+    input, select, textarea { font-size: 16px !important; }
+  }
+  @media (max-width: 980px) and (min-width: 681px) {
+    [data-g="6b"] { --cols: 3; }
   }
 
   /* Ambientación navideña de todo el sitio: se activa con html[data-navidad]
@@ -183,7 +211,7 @@
         <a href="#historia" style="color:#33322F;padding:4px 0;border-bottom:1px solid transparent" style-hover="border-bottom:1px solid #B98B5C;color:#96693C">Nosotros</a>
         <a href="/seguimiento" onClick="{{ openTracking }}" style="color:#33322F;padding:4px 0;border-bottom:1px solid transparent" style-hover="border-bottom:1px solid #B98B5C;color:#96693C">Seguimiento</a>
       </nav>
-      <div style="display:flex;align-items:center;gap:18px;flex:0 0 auto">
+      <div data-hdr-icons="1" style="display:flex;align-items:center;gap:18px;flex:0 0 auto">
         <a data-asesoria="1" href="https://wa.me/56993973241" target="_blank" style="display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.1em;color:#6E6A63;border:1px solid #E7E0D6;border-radius:999px;padding:8px 14px" style-hover="border-color:#B98B5C;color:#96693C">
           <i class="ph-light ph-whatsapp-logo" style="font-size:17px"></i>
           <span>Asesoría</span>
@@ -510,7 +538,7 @@
         <div style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#96693C;margin-bottom:16px">Clientes felices</div>
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:48px;margin:0;color:#2B2A28">La mejor recomendación</h2>
       </div>
-      <div data-g="3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+      <div data-g="3" data-testi="1" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
         <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="3">
           <div style="background:#FFFDF9;border:1px solid #EFE7DB;padding:44px 38px;display:flex;flex-direction:column;gap:20px">
             <div style="display:flex;gap:4px;color:#B98B5C">
@@ -598,7 +626,7 @@
       </aside>
 
       <div>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:26px">
+        <div data-sortbar="1" style="display:flex;align-items:center;justify-content:space-between;margin-bottom:26px">
           <span style="font-size:13px;color:#8A847B;letter-spacing:.04em">{{ resultLabel }}</span>
           <div style="display:flex;align-items:center;gap:12px">
             <span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#A29B91">Ordenar</span>
@@ -1322,7 +1350,7 @@
       <div style="height:1px;background:linear-gradient(90deg,transparent,#E7E0D6 8%,#E7E0D6 92%,transparent);margin-bottom:26px"></div>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;font-size:12.5px;color:#A29B91;letter-spacing:.04em">
         <span>© 2026 EmiGus Joyas / Plata 925 — Hecho con cariño en Chile</span>
-        <div style="display:flex;gap:24px">
+        <div data-footlinks="1" style="display:flex;gap:24px">
           <a href="#" onClick="{{ noop }}" style="color:#A29B91" style-hover="color:#96693C">Términos y condiciones</a>
           <a href="#" onClick="{{ noop }}" style="color:#A29B91" style-hover="color:#96693C">Privacidad</a>
           <span>Precios en pesos chilenos (CLP)</span>
