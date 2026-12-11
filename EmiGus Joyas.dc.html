@@ -5,7 +5,7 @@
 <base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EmiGus Joyas | Joyas de Plata 925 con envío a todo Chile</title>
-<meta name="description" content="Joyería familiar chilena especializada en Plata 925. Collares, pulseras, anillos y aros para mujer, hombre y bebés. Envío gratis sobre $80.000 y atención personalizada por WhatsApp.">
+<meta name="description" content="Joyería familiar chilena especializada en Plata 925. Collares, pulseras, anillos y aros para mujer, hombre y bebés. Envío gratis en San José de Maipo y Pirque, y en Puente Alto sobre $25.000. Despacho a todo Chile y atención personalizada por WhatsApp.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/og-emigus.jpg">
@@ -496,7 +496,7 @@
         <div style="max-width:520px">
           <div style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#DFC0A0;margin-bottom:18px">Envío gratis</div>
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:56px;line-height:1.05;margin:0 0 20px;color:#FFFDF9">Tu joya llega a<br>cualquier rincón de Chile</h2>
-          <p style="font-size:17px;line-height:1.75;color:rgba(255,253,249,.82);margin:0 0 36px;text-wrap:pretty">Despacho sin costo en compras sobre {{ freeShipLabel }}, con seguimiento y empaque listo para regalar.</p>
+          <p style="font-size:17px;line-height:1.75;color:rgba(255,253,249,.82);margin:0 0 36px;text-wrap:pretty">Sin costo en San José de Maipo y Pirque, y en Puente Alto en compras sobre {{ freeShipLabel }}. Al resto de Chile, con seguimiento y empaque listo para regalar.</p>
           <a href="/joyas" onClick="{{ openTodos }}" style="display:inline-flex;align-items:center;gap:10px;padding:16px 32px;border:1px solid #FFFDF9;color:#FFFDF9;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;transition:all .45s ease" style-hover="background:#FFFDF9;color:#2B2A28">Comprar ahora <i class="ph-light ph-arrow-right" style="font-size:15px"></i></a>
         </div>
       </div>
@@ -753,10 +753,12 @@
         </sc-if>
         <div style="display:flex;justify-content:space-between;font-size:14.5px;color:#5C5850"><span>Envío</span><span style="{{ shipStyle }}">{{ shippingFmt }}</span></div>
         <div>
-          <div style="height:3px;background:#F1E9DE;overflow:hidden">
+          <sc-if value="{{ showShipProgress }}" hint-placeholder-val="{{ false }}">
+          <div style="height:3px;background:#F1E9DE;overflow:hidden;margin-bottom:12px">
             <div style="{{ progressStyle }}"></div>
           </div>
-          <p style="font-size:12.5px;color:#8A847B;margin:12px 0 0;line-height:1.6">{{ shipMessage }}</p>
+          </sc-if>
+          <p style="font-size:12.5px;color:#8A847B;margin:0;line-height:1.6">{{ shipMessage }}</p>
         </div>
         <div style="height:1px;background:linear-gradient(90deg,transparent,#E7E0D6 6%,#E7E0D6 94%,transparent)"></div>
         <div style="display:flex;flex-direction:column;gap:10px">
@@ -905,8 +907,8 @@
           <div style="margin-top:26px;background:#F8F1E9;padding:26px 24px;display:flex;gap:16px;align-items:flex-start">
             <i class="ph-light ph-truck" style="font-size:24px;color:#B98B5C;flex:0 0 auto"></i>
             <div>
-              <div style="font-size:15px;color:#2B2A28;margin-bottom:5px">Envío gratis sobre {{ freeShipLabel }}</div>
-              <p style="font-size:13.5px;line-height:1.65;color:#6E6A63;margin:0">A todo Chile, sin letra chica. Bajo ese monto, el despacho queda por pagar directo a la empresa de envíos (BlueExpress o Starken) al recibir tu pedido.</p>
+              <div style="font-size:15px;color:#2B2A28;margin-bottom:5px">Envío gratis en el Cajón del Maipo y Puente Alto</div>
+              <p style="font-size:13.5px;line-height:1.65;color:#6E6A63;margin:0">Gratis en San José de Maipo y Pirque, en cualquier compra. En Puente Alto, gratis en compras sobre {{ freeShipLabel }}. Al resto de Chile, el despacho queda por pagar directo a la empresa de envíos (BlueExpress o Starken) al recibir tu pedido.</p>
             </div>
           </div>
         </div>
@@ -1272,7 +1274,7 @@
           <i class="ph-light ph-truck" style="font-size:30px;color:#E2BF95;flex:0 0 auto"></i>
           <div>
             <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;margin-bottom:8px">Envío a todo Chile</div>
-            <p style="font-size:14px;line-height:1.7;color:rgba(253,251,248,.72);margin:0">Gratis sobre {{ freeShipLabel }}, con seguimiento hasta tu puerta.</p>
+            <p style="font-size:14px;line-height:1.7;color:rgba(253,251,248,.72);margin:0">Gratis en San José de Maipo y Pirque, y en Puente Alto sobre {{ freeShipLabel }}.</p>
           </div>
         </div>
         <div style="display:flex;gap:18px;align-items:flex-start">
@@ -1650,7 +1652,7 @@
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440},&quot;heroHeadline&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Descubre la elegancia de la Plata 925&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Portada&quot;},&quot;freeShipThreshold&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:80000,&quot;min&quot;:20000,&quot;max&quot;:150000,&quot;step&quot;:5000,&quot;unit&quot;:&quot;CLP&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Comercial&quot;},&quot;promoActive&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Comercial&quot;},&quot;showInstagram&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440},&quot;heroHeadline&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Descubre la elegancia de la Plata 925&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Portada&quot;},&quot;freeShipThreshold&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:25000,&quot;min&quot;:10000,&quot;max&quot;:150000,&quot;step&quot;:5000,&quot;unit&quot;:&quot;CLP&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Comercial&quot;},&quot;promoActive&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Comercial&quot;},&quot;showInstagram&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home&quot;}}">
 const CATS = { mujer: 'Mujer', hombre: 'Hombre', bebes: 'Bebés / Niños' };
 
 // Antes solo se ofrecían números pares (10-24), pero en la práctica también
@@ -2010,7 +2012,7 @@ const HELP_ORDER = ['envios', 'cambios', 'cuidado', 'tallas', 'faq'];
 
 const FAQS = [
   { q: '¿La plata es auténtica?', a: 'Sí. Todas nuestras piezas son Plata 925, es decir 92,5% de plata pura, el estándar de la joyería fina. Cada joya lleva su sello 925 grabado y la revisamos una por una antes de despacharla.' },
-  { q: '¿Hacen envíos a todo Chile?', a: 'Sí, despachamos de Arica a Punta Arenas con BlueExpress o Starken. El envío es gratis en compras sobre $80.000; bajo ese monto queda por pagar directo a la empresa de envíos al recibir tu pedido.' },
+  { q: '¿Hacen envíos a todo Chile?', a: 'Sí, despachamos de Arica a Punta Arenas con BlueExpress o Starken. El envío es gratis en San José de Maipo y Pirque, y en Puente Alto en compras sobre $25.000. Al resto de Chile queda por pagar directo a la empresa de envíos al recibir tu pedido.' },
   { q: '¿Cuánto demora el despacho?', a: 'Preparamos tu pedido en 24 a 48 horas hábiles. Después, la entrega toma entre 1 y 3 días hábiles en Región Metropolitana, 2 a 6 días en regiones y 4 a 8 días en zonas extremas. Te enviamos el número de seguimiento apenas sale.' },
   { q: '¿Cómo puedo pagar?', a: 'Puedes pagar por transferencia bancaria o a través de MercadoPago, con cualquier medio de pago, incluidas tarjetas de débito y crédito. Si eliges transferencia, te enviamos los datos al finalizar la compra y despachamos apenas confirmamos el pago.' },
   { q: '¿Las joyas tienen garantía?', a: 'Sí. Tienes 10 días desde que recibes tu pedido para avisarnos si la pieza presenta una falla de fabricación. La cambiamos sin costo, incluido el envío.' },
@@ -2021,6 +2023,16 @@ const FAQS = [
   { q: '¿Cómo contacto a EmiGus Joyas?', a: 'Por WhatsApp al +56 9 9397 3241, por Instagram en @emigusjoyas o escribiendo a emigus.joyas@gmail.com. Respondemos personalmente, casi siempre el mismo día.' }
 ];
 
+// Zona de envío según la comuna escrita en el carrito (sin tildes ni mayúsculas).
+// Incluye las localidades de San José de Maipo, que la gente suele escribir en vez de la comuna.
+const SHIP_LOCAL = ['san jose de maipo', 'sjm', 'cajon del maipo', 'pirque', 'las vertientes', 'el canelo', 'el manzano', 'guayacan', 'san gabriel', 'el melocoton', 'san alfonso', 'el romeral', 'el ingenio', 'el volcan', 'banos morales', 'lo valdes', 'la obra', 'el toyo', 'la florida de pirque', 'el principal', 'lo arcaya', 'la puntilla'];
+function shipZone(comuna) {
+  const c = String(comuna || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!c) return '';
+  if (SHIP_LOCAL.some(k => c === k || c.startsWith(k + ' ') || c.endsWith(' ' + k) || c.includes(' ' + k + ' '))) return 'local';
+  if (c === 'puente alto' || c.includes('puente alto')) return 'puentealto';
+  return 'otra';
+}
 const clp = n => '$' + Math.round(n).toLocaleString('es-CL');
 
 // Rutas limpias (/mujer, /joya/149-…, /ayuda/envios): emigus-seo.js traduce
@@ -3291,7 +3303,7 @@ class Component extends DCLogic {
 
   renderVals() {
     const s = this.state;
-    const threshold = this.props.freeShipThreshold ?? 80000;
+    const threshold = this.props.freeShipThreshold ?? 25000;
     const allProds = this.allProducts();
     const byId = id => allProds.find(p => p.id === id);
 
@@ -3336,11 +3348,13 @@ class Component extends DCLogic {
     const discountPercent = s.cartCoupon ? s.cartCoupon.percent : 0;
     const discount = Math.round(subtotal * discountPercent / 100);
     const total = subtotal - discount;
-    // El envío nunca se cobra a través del sitio: sobre el umbral es gratis,
-    // bajo el umbral queda "Por pagar" directo a la empresa de envíos
-    // (BlueExpress o Starken) al recibir o retirar el pedido.
-    const freeShip = subtotal >= threshold;
-    const pct = Math.min(100, Math.round((subtotal / threshold) * 100));
+    // El envío nunca se cobra a través del sitio. Gratis siempre en
+    // San José de Maipo y Pirque; en Puente Alto, gratis sobre el umbral
+    // (freeShipThreshold, $25.000). Resto de Chile: "Por pagar" directo a
+    // la empresa de envíos (BlueExpress o Starken) al recibir el pedido.
+    const zone = shipZone(s.checkoutComuna);
+    const freeShip = zone === 'local' || (zone === 'puentealto' && subtotal >= threshold);
+    const pct = zone === 'puentealto' ? Math.min(100, Math.round((subtotal / threshold) * 100)) : (freeShip ? 100 : 0);
 
     const catTitles = { todas: 'Toda la colección', mujer: 'Joyas de Mujer', hombre: 'Joyas de Hombre', bebes: 'Joyas de Bebés y Niños' };
     const blurbs = {
@@ -3392,7 +3406,7 @@ class Component extends DCLogic {
       editedCount: (() => { const v = Object.values(s.overrides); const del = v.filter(o => o.del).length; const ed = v.length - del; return [ed ? ed + (ed === 1 ? ' editada' : ' editadas') : '', del ? del + (del === 1 ? ' eliminada' : ' eliminadas') : ''].filter(Boolean).join(' / ') || 'sin cambios'; })(),
       overrideSaveError: s.overrideSaveError,
       hasOverrideSaveError: !!s.overrideSaveError,
-      announcementRef: this.siteTextRef('ENVIO GRATIS A TODO CHILE POR COMPRAS SOBRE $80.000.', s.siteContent.announcement ?? 'ENVIO GRATIS A TODO CHILE POR COMPRAS SOBRE $80.000.'),
+      announcementRef: this.siteTextRef('ENVÍO GRATIS EN SAN JOSÉ DE MAIPO Y PIRQUE — EN PUENTE ALTO SOBRE $25.000', s.siteContent.announcement ?? 'ENVÍO GRATIS EN SAN JOSÉ DE MAIPO Y PIRQUE — EN PUENTE ALTO SOBRE $25.000'),
       saveAnnouncement: this.saveSiteText('announcement'),
       heroTitleRef: this.siteTextRef('Descubre la elegancia de la Plata 925', s.siteContent.heroTitle ?? this.props.heroHeadline ?? 'Descubre la elegancia de la Plata 925'),
       saveHeroTitle: this.saveSiteText('heroTitle'),
@@ -3634,7 +3648,7 @@ class Component extends DCLogic {
       })),
 
       envioIcons: [
-        { icon: 'ph-light ph-truck', title: 'Envío gratis', text: 'Sin costo en compras sobre ' + clp(threshold), },
+        { icon: 'ph-light ph-truck', title: 'Envío gratis', text: 'En San José de Maipo y Pirque, y en Puente Alto sobre ' + clp(threshold) },
         { icon: 'ph-light ph-package', title: 'Preparación', text: 'Armamos y revisamos tu pedido en 24 a 48 horas hábiles.' },
         { icon: 'ph-light ph-map-pin-line', title: 'Todo Chile', text: 'De Arica a Punta Arenas, con empresas de transporte con seguimiento.' },
         { icon: 'ph-light ph-gift', title: 'Listo para regalar', text: 'Cada joya viaja en su empaque, sin costo adicional.' }
@@ -3643,8 +3657,8 @@ class Component extends DCLogic {
         { text: 'Preparamos y revisamos cada pieza a mano antes de cerrarla en su empaque.' },
         { text: 'Despachamos de lunes a viernes; los pedidos del fin de semana salen el lunes siguiente.' },
         { text: 'Te avisamos por WhatsApp o correo cuando tu pedido sale, con su número de seguimiento.' },
-        { text: 'El envío gratis sobre ' + clp(threshold) + ' aplica a todo Chile, sin monto oculto ni recargo por zona.' },
-        { text: 'Bajo ese monto, el despacho queda por pagar directo a BlueExpress o Starken al recibir tu pedido.' },
+        { text: 'En San José de Maipo y Pirque el envío es gratis en cualquier compra, y en Puente Alto en compras sobre ' + clp(threshold) + '.' },
+        { text: 'Al resto de Chile, el despacho queda por pagar directo a BlueExpress o Starken al recibir tu pedido.' },
         { text: 'Si nadie recibe el paquete, la empresa de transporte reagenda la entrega o lo deja en sucursal.' }
       ],
       envioTable: [
@@ -3754,11 +3768,16 @@ class Component extends DCLogic {
       checkoutHasError: !!s.checkoutError,
       cartSummaryLabel: s.cart.length === 0 ? 'Sin joyas por ahora' : lines.length + (lines.length === 1 ? ' joya seleccionada' : ' joyas seleccionadas') + ' — precios en CLP',
       subtotalFmt: clp(subtotal),
-      shippingFmt: freeShip || subtotal === 0 ? 'Gratis' : 'Por pagar',
-      shipStyle: freeShip || subtotal === 0 ? { color: '#96693C', letterSpacing: '.1em', fontSize: '12px', textTransform: 'uppercase' } : {},
+      shippingFmt: freeShip ? 'Gratis' : (!zone ? 'Según tu comuna' : 'Por pagar'),
+      shipStyle: freeShip ? { color: '#96693C', letterSpacing: '.1em', fontSize: '12px', textTransform: 'uppercase' } : {},
       totalFmt: clp(total),
       progressStyle: { height: '3px', width: pct + '%', background: freeShip ? '#B98B5C' : '#DFC9AE', transition: 'width .6s cubic-bezier(.22,.61,.36,1)' },
-      shipMessage: freeShip ? '¡Listo! Tu envío va sin costo a cualquier parte de Chile.' : 'Envío por pagar directo a la empresa (BlueExpress o Starken) al recibir tu pedido. Te faltan ' + clp(threshold - subtotal) + ' para que sea gratis.',
+      showShipProgress: zone === 'puentealto',
+      shipMessage: !zone
+        ? 'Envío gratis en San José de Maipo y Pirque, y en Puente Alto sobre ' + clp(threshold) + '. Al resto de Chile, por pagar directo a la empresa (BlueExpress o Starken) al recibir tu pedido. Escribe tu comuna más abajo.'
+        : zone === 'local' ? 'Tu envío va sin costo.'
+        : zone === 'puentealto' ? (freeShip ? 'Tu envío en Puente Alto va sin costo.' : 'En Puente Alto el envío es gratis sobre ' + clp(threshold) + '. Te faltan ' + clp(threshold - subtotal) + '.')
+        : 'Envío por pagar directo a la empresa (BlueExpress o Starken) al recibir tu pedido.',
 
       hasCartCoupon: !!s.cartCoupon,
       noCartCoupon: !s.cartCoupon,

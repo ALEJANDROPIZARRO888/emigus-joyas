@@ -17,7 +17,7 @@
   var SITE = 'https://emigus.cl';
   var NAME = 'EmiGus Joyas';
   var DEFAULT_IMG = SITE + '/assets/og-emigus.jpg';
-  var SHIP = 'Envío a todo Chile, gratis sobre $80.000.';
+  var SHIP = 'Envío gratis en San José de Maipo y Pirque, y en Puente Alto sobre $25.000. Despacho a todo Chile.';
 
   var CAT_SLUG = { todas: 'joyas', mujer: 'mujer', hombre: 'hombre', bebes: 'bebes' };
   var SLUG_CAT = { joyas: 'todas', mujer: 'mujer', hombre: 'hombre', bebes: 'bebes' };
@@ -50,7 +50,7 @@
 
   var HELP_META = {
     envios: { h: 'Envíos a todo Chile', title: 'Envíos a todo Chile | Plazos y costos | ' + NAME,
-      desc: 'Despachamos joyas de Plata 925 de Arica a Punta Arenas con BlueExpress o Starken. Envío gratis sobre $80.000 y plazos de entrega por región.' },
+      desc: 'Despachamos joyas de Plata 925 de Arica a Punta Arenas con BlueExpress o Starken. Envío gratis en San José de Maipo y Pirque, y en Puente Alto sobre $25.000; plazos de entrega por región.' },
     cambios: { h: 'Cambios y devoluciones', title: 'Cambios y devoluciones | ' + NAME,
       desc: 'Cómo solicitar un cambio en EmiGus Joyas: 10 días de garantía por fallas de fabricación, sin costo y con atención personalizada por WhatsApp.' },
     cuidado: { h: 'Cuidado de la Plata 925', title: 'Cómo cuidar y limpiar tus joyas de Plata 925 | ' + NAME,
@@ -63,7 +63,7 @@
 
   var HOME = {
     title: NAME + ' | Joyas de Plata 925 con envío a todo Chile',
-    desc: 'Joyería familiar chilena especializada en Plata 925. Collares, pulseras, anillos y aros para mujer, hombre y bebés. Envío gratis sobre $80.000 y atención personalizada por WhatsApp.'
+    desc: 'Joyería familiar chilena especializada en Plata 925. Collares, pulseras, anillos y aros para mujer, hombre y bebés. Envío gratis en San José de Maipo y Pirque, y en Puente Alto sobre $25.000. Despacho a todo Chile y atención personalizada por WhatsApp.'
   };
 
   function slug(s) {

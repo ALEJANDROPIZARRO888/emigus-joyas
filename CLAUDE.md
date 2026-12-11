@@ -9,7 +9,7 @@
 - Titulares en Cormorant Garamond, texto en Jost.
 - Moneda: pesos chilenos (CLP), formato $18.500.
 - Categorías: Mujer, Hombre, Bebés / Niños.
-- Contacto: WhatsApp +56 9 9397 3241, emigus.joyas@gmail.com, instagram.com/emigusjoyas. Envío gratis sobre $80.000; bajo ese monto el envío es "Por pagar" directo a la empresa (BlueExpress o Starken) al recibir el pedido — no se cobra por el sitio.
+- Contacto: WhatsApp +56 9 9397 3241, emigus.joyas@gmail.com, instagram.com/emigusjoyas. Envío (desde dic 2026): gratis siempre en San José de Maipo y Pirque, gratis en Puente Alto sobre $25.000 (prop freeShipThreshold); resto de Chile "Por pagar" directo a la empresa (BlueExpress o Starken) al recibir el pedido — nunca se cobra por el sitio. La zona sale de la comuna escrita en el carrito (shipZone en el HTML, incluye localidades del Cajón). Ya NO existe el envío gratis a todo Chile sobre $80.000.
 - Notificación de ventas: cada pago aprobado por MercadoPago dispara un correo a emigus.joyas@gmail.com con el detalle completo (vía Resend, en api/mp-webhook.js), además de registrarse en la hoja de Sheets "Pedidos".
 
 ## Catálogo
